@@ -1,0 +1,150 @@
+
+
+
+/* Page styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;    margin: 0; }
+
+
+/* Registration form container */
+
+.container {
+    background-color: #ffffff;
+
+     padding: 25px 30px;     border-radius: 8px;
+
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    width: 400px;
+    max-width: calc(100% - 60px); }
+
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    color: #333333; }
+
+
+/* Description */
+
+.description {
+    text-align: center;
+    color: #666666;
+    margin-bottom: 25px; }
+
+
+/* Individual form groups */
+
+.form-group {
+    margin-bottom: 15px; }
+
+
+/* Labels */
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold; }
+
+
+/* Input fields */
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    box-sizing: border-box;     font-size: 15px; }
+
+
+/* Input focus */
+.form-group input:focus {
+    outline: none;
+    border-color: #3498db; }
+
+
+/* Error messages */
+.error-message {
+    display: block;
+    color: #e74c3c;
+     font-size: 0.9em;
+
+      margin-top: 5px;
+
+    min-height: 1em; }
+
+
+/* Password instructions */
+.form-group small {
+    display: block;
+
+    font-size: 0.8em;
+
+    color: #777777;
+
+    margin-top: 5px;
+}
+
+
+/* Form status message */
+
+#formMessage {
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* Successful message */
+
+.success-message {
+    color: #287a55;
+}
+
+
+/* Submit button */
+
+button[type="submit"] {
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #3498db;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 4px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+
+/* Button hover */
+
+button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+
+/* Responsive styling */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 100%;
+        padding: 20px;
+    }
+
+}
